@@ -6,6 +6,12 @@ import ContactPage from './pages/ContactPage'
 import RegisterPage from './pages/RegisterPage'
 import './styles/App.css'
 import logo from './assets/images/technogene-logo.jpg'
+import { BrowserRouter } from 'react-router-dom';
+
+<BrowserRouter basename="/workshop-website/">
+  <App />
+</BrowserRouter>
+
 
 function App() {
   return (
